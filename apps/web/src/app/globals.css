@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --color-navy: #10243A;
+  --color-emerald: #16A078;
+  --color-bg: #F5F7FA;
+  --color-border-subtle: #E2E8F0;
+  --color-amber: #D97706;
+  --color-danger: #DC2626;
+  --color-slate-info: #475569;
+  --font-sans: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: #F5F7FA;
+  color: #10243A;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

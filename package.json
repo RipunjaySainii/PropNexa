@@ -1,0 +1,19 @@
+{
+  "name": "propnexa",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PropNexa — Real Estate Freelancer Marketplace (Milestone 1 Foundation & Auth)",
+  "packageManager": "pnpm@12.30.1",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "build": "pnpm --filter @propnexa/shared build && pnpm --filter @propnexa/api build && pnpm --filter @propnexa/web build",
+    "dev:api": "pnpm --filter @propnexa/api dev",
+    "dev:web": "pnpm --filter @propnexa/web dev",
+    "db:apply": "pnpm --filter @propnexa/api db:apply",
+    "db:seed": "pnpm --filter @propnexa/api db:seed",
+    "test": "pnpm --filter @propnexa/shared test && pnpm --filter @propnexa/api test",
+    "typecheck": "pnpm --filter @propnexa/shared build && pnpm --filter @propnexa/api exec tsc --noEmit && pnpm --filter @propnexa/web exec tsc --noEmit"
+  }
+}

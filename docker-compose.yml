@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: propnexa-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: propnexa
+      POSTGRES_PASSWORD: propnexa_dev
+      POSTGRES_DB: propnexa
+    ports:
+      - "5433:5432"
+    volumes:
+      - propnexa_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U propnexa -d propnexa"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  propnexa_pgdata:
